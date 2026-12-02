@@ -19,66 +19,66 @@
 [18] Shortcuts and little tricks
 [19] Common problems
 [20] Glossary
-[21] <b>How to read this guide.</b> If this is your first time, read chapters 1 to 3 and come back to the rest whenever you like. All the screenshots use made-up demo data: no figure is real.
+[21] If this is your first time, read chapters 1 to 3 and come back to the rest whenever you like. All the screenshots use made-up demo data: no figure is real.
 [22] Kreix is a personal finance program. It reads the statements you download from your bank and shows you, in one place, how much you have, how much you spend, how much you save and how your investments are doing. It comes in two forms that share the same logic and the same data format:
 [23] Windows program
 [24] The main program, for Windows 10 and 11. This is where you import statements, organize everything and make backups.
 [25] Phone app
 [26] The same app adapted to the phone (Android and iPhone). It installs from the browser, with no app store, and works without a connection. Your data is passed to it from the computer with a QR code.
-[27] Four ideas worth having clear
-[28] <b>Kreix does not connect to your bank.</b> It never asks for passwords or access. It works with CSV or Excel files that you download yourself from your bank's website or app.
-[29] <b>Everything stays on your device.</b> There are no accounts, servers or telemetry. Your data is stored encrypted with a master password that only you know.
-[30] <b>You can re-import without worrying.</b> If you import the same statement twice, or two that overlap, only what is new is added.
-[31] <b>Almost everything can be undone.</b> After every important change a notice appears with an <i>Undo</i> button.
+[27] How it works
+[28] Kreix does not connect to your bank or ask for your passwords. It works with CSV or Excel files that you download yourself from your bank's website or app.
+[29] Everything stays on your device: there are no accounts, servers or telemetry. Your data is stored encrypted with a master password that only you know.
+[30] If you import the same statement twice, or two that overlap, only what is new is added.
+[31] After every important change a notice appears with an <i>Undo</i> button.
 [32] What you need to get started
 [33] A device running Windows 10 or 11 (64-bit), for the program. The phone is optional.
-[34] Your bank statements in <b>CSV or Excel</b> (PDFs are not imported). The banks recognized out of the box are listed in chapter 3; for any other, Kreix helps you say which column is which.
+[34] Your bank statements in CSV or Excel (PDFs are not imported). The banks recognized out of the box are listed in chapter 3; for any other, Kreix helps you say which column is which.
 [35] A few minutes to choose a master password you will not forget: <b>if you lose it, nobody can recover your data</b>.
 [36] Installing the program
 [37] Download the installer (<i>Kreix-Setup-0.6.1.exe</i>) from the website and open it.
 [38] The installer does not ask for administrator permissions: it installs Kreix in your user folder and creates a shortcut in the Start menu and, if you want, on the desktop. You can choose the installer's language (Spanish, Catalan or English).
 [39] Because the installer is not signed yet, Windows may warn you the first time. Click <b>More info</b> and then <b>Run anyway</b>.
-[40] <b>Uninstalling</b> does not delete your data: it stays in <code>%APPDATA%\Kreix</code> until you remove it.
+[40] Uninstalling does not delete your data: it stays in <code>%APPDATA%\Kreix</code> until you remove it.
 [41] The master password
 [42] The first time you open Kreix it asks you to create a master password (minimum 8 characters). Below it, a meter with four segments, which fill up and go from red to yellow to green, and a sentence tell you how hard it would be to guess and how to improve it. It is a warning, not a rule: the only minimum is 8 characters.
 [43] Creating the master password, with the strength meter.
 [44] <b>Write it down somewhere safe.</b> Kreix encrypts your data with it and there is no spare key. If you forget it, the only way out is to start from scratch.
 [45] The welcome
 [46] Next, a dialog asks you three quick questions. Everything can be changed later in <b>Settings</b>:
-[47] <b>Language.</b> Spanish, Catalan or English. The system's language is suggested.
-[48] <b>Your name.</b> So that Home greets you according to the time of day. It is optional.
-[49] <b>What you want to manage.</b> Your bank accounts, your investments or both (at least one always stays on). Home adapts to what you choose.
+[47] Language: Spanish, Catalan or English. The system's language is suggested.
+[48] Your name, so that Home greets you according to the time of day. It is optional.
+[49] What you want to manage: your bank accounts, your investments or both (at least one always stays on). Home adapts to what you choose.
 [50] The first screen
 [51] While Kreix is still empty, Home explains in three steps what to download and where to drop it, and offers <b>Try with sample data</b>: made-up data, with a notice at the top and a <i>Start with my data</i> button. It removes itself as soon as you import real statements, so it never gets mixed up with yours.
 [52] Home with an empty Kreix: three steps to get started.
 [53] Everything starts at <b>Data &gt; Import</b>. Download your bank statement as CSV or Excel, drag it into the window (or click <i>Select files</i>) and choose the account it belongs to.
-[54] <b>Drop the file.</b> Kreix detects the bank and the file type from the headers, not from the name or the extension. Files with no extension or with <i>.csv.txt</i> work too.
-[55] <b>Check what it has read.</b> A card appears for each file with its type, the number of rows, the dates, how many transactions are new and how many were already there. Nothing has been saved yet.
-[56] <b>Click Import.</b> Only the new transactions are saved, and a notice lets you <i>Undo</i> if something is not what you expected.
+[54] Drop the file. Kreix detects the bank and the file type from the headers, not from the name or the extension. Files with no extension or with <i>.csv.txt</i> work too.
+[55] Check what it has read: a card appears for each file with its type, the number of rows, the dates, how many transactions are new and how many were already there. Nothing has been saved yet.
+[56] Click <b>Import</b>. Only the new transactions are saved, and a notice lets you <i>Undo</i> if something is not what you expected.
 [57] Import preview: what Kreix has read, before saving anything.
 [58] Which files it recognizes
 [59] Source
 [60] File
 [61] Notes
-[62] <b>Imagin</b>
+[62] Imagin
 [63] Transactions statement
 [64] CSV or Excel
-[65] <b>MyInvestor</b>
+[65] MyInvestor
 [66] Operations and portfolio
 [67] The portfolio statement has no date: Kreix asks you which day it corresponds to.
-[68] <b>CaixaBank</b>
+[68] CaixaBank
 [69] Income and expenses in separate columns. Being tested.
-[70] <b>Santander</b>
+[70] Santander
 [71] Being tested.
-[72] <b>Revolut</b>
+[72] Revolut
 [73] Account statement (CSV)
 [74] In English or Spanish. Subtracts the fee and only reads transactions in euros. Being tested.
-[75] <b>Trade Republic</b>
+[75] Trade Republic
 [76] Transactions (CSV)
 [77] Reads the cash account; leaves out stock purchases and sales. Being tested.
-[78] <b>Any other bank</b>
+[78] Any other bank
 [79] A wizard asks you which column is which.
-[80] <b>Price history</b>
+[80] Price history
 [81] CSV or Excel of a fund
 [82] One date column and one price column, and optionally the ISIN.
 [83] It accepts CSV with semicolons, commas or tabs, in UTF-8 or Windows-1252, and Excel (<i>.xlsx</i> and the old <i>.xls</i>, even the kind some banks save as a web table). Amounts in Spanish format (<i>-2,99EUR</i>, <i>1.234,56 €</i>) are cleaned up automatically. A <i>.kreix</i> file is restored directly (chapter 8).
@@ -91,50 +91,244 @@
 [90] The wizard for importing from another bank.
 [91] Before saving you see how many transactions are read and the first ones, so you can check dates, amounts and signs. The format is saved under the name you give it and is applied automatically to later files; in <i>Import &gt; Banks I already know</i> you can forget it.
 [92] Duplicates and several accounts
-[93] <b>Kreix never duplicates transactions.</b> You can re-import the same statement, or several that overlap. Two identical payments on the same day are told apart by the balance that follows.
-[94] In Import you choose the <b>destination account</b> of each statement. The same statement imported into two different accounts does not count as a duplicate. The investment portfolio is a single one.
+[93] Kreix does not duplicate transactions even if you re-import the same statement or several that overlap. Two identical payments on the same day are told apart by the balance that follows.
+[94] In Import you choose the destination account of each statement. The same statement imported into two different accounts does not count as a duplicate. The investment portfolio is a single one.
 [95] If a file cannot be read, Kreix explains why and what to do (for example, download it again as CSV or Excel without editing it).
 [96] A fund's price history
 [97] If you have downloaded a fund's price history (from your bank, Morningstar, Yahoo or Investing), drop it into Import too. Kreix takes the ISIN from a column, from the file name or from the <i>Fund of the history</i> selector. With it, each fund's chart goes from one point per month to real daily points. Today's value does not change: your latest portfolio statement still rules.
-[98] At the top left are the three views of your data: <b>Home</b>, <b>Accounts</b> and <b>Investments</b>. Below, with their icons, are the tools: <b>Data</b> (with <i>Import</i> and <i>Export</i>), <b>Settings</b> and <b>Help</b>, and under them the light/dark mode switch and the eye for privacy mode.
+[98] At the top left are the three views of your data: Home, Accounts and Investments. Below, with their icons, are the tools: Data (with <i>Import</i> and <i>Export</i>), Settings and Help, and under them the light/dark mode switch and the eye for privacy mode.
 [99] Home
 [100] Your situation at a glance. It greets you according to the time of day with your name, the day and the time, and the date of the last data update (the last day you imported something).
 [101] Home: net worth, return, savings rate, forecast, upcoming payments and budgets.
-[102] <b>Net worth:</b> everything you own, accounts plus investments, with how much is cash and how much is invested. A green or red line says how much it has gone up or down compared with the close of the previous month.
-[103] <b>Overall return and savings rate for the month.</b>
-[104] <b>End-of-month forecast:</b> how much money you will have on the last day of the month, given your remaining fixed payments, your fixed income still to come (your salary) and your daily spending. It is an estimate and Help explains how it is made.
-[105] <b>Upcoming payments:</b> your recurring payments due in the next few weeks, by date.
-[106] <b>Budgets of the month:</b> they move on by themselves one by one; you can move through them with the arrows, the dots or the ← → keys.
-[107] <b>Savings goals</b> and <b>To classify:</b> transactions with no category, with a suggested rule if a merchant repeats.
-[108] Once data is loaded, a list of <b>first steps</b> (import the account, the operations, the portfolio, set a budget) that you can hide.
-[109] <b>A lively Home.</b> Next to the greeting there is an animated sky that follows the real time (sun by day, moon and stars at night), with Blitzen and Black, the author's dogs. It can be turned off in <i>Settings &gt; Animated sky and light by time of day</i>.
+[102] Net worth: everything you own, accounts plus investments, with how much is cash and how much is invested. A green or red line says how much it has gone up or down compared with the close of the previous month.
+[103] Overall return and savings rate for the month.
+[104] End-of-month forecast: how much money you will have on the last day of the month, given your remaining fixed payments, your fixed income still to come (your salary) and your daily spending. It is an estimate and Help explains how it is made.
+[105] Upcoming payments: your recurring payments due in the next few weeks, by date.
+[106] Budgets of the month: they move on by themselves one by one; you can move through them with the arrows, the dots or the ← → keys.
+[107] Savings goals, and To classify: transactions with no category, with a suggested rule if a merchant repeats.
+[108] Once data is loaded, a list of first steps (import the account, the operations, the portfolio, set a budget) that you can hide.
+[109] Next to the greeting there is an animated sky that follows the real time (sun by day, moon and stars at night), with Blitzen and Black, the author's dogs. It can be turned off in <i>Settings &gt; Animated sky and light by time of day</i>.
 [110] Accounts
 [111] Everything about your bank accounts: balance, income, expenses, savings rate, average spending, biggest expense and main category; expenses by category, balance over time, income and expenses by month, budgets, recurring payments and the transactions table.
 [112] Accounts: metrics, charts, budgets, recurring payments and transactions.
-[113] <b>By month or overall.</b> The selector at the top switches between <i>All history</i> and each month with data (the arrows jump to the previous or next month). In a month, the balance is the closing balance and the average spending changes from monthly to daily.
-[114] <b>Several accounts.</b> The selector has a checkbox for each account: tick the ones you want to combine and everything is recalculated with them. <i>Manage accounts</i> lets you add, rename and delete.
+[113] The selector at the top switches between <i>All history</i> and each month with data (the arrows jump to the previous or next month). In a month, the balance is the closing balance and the average spending changes from monthly to daily.
+[114] With several accounts, the selector has a checkbox for each one: tick the ones you want to combine and everything is recalculated with them. <i>Manage accounts</i> lets you add, rename and delete.
 [115] Investments
 [116] Everything about your portfolio: value, contributed, capital gain, return (TWR and IRR), distribution by fund, contributed versus value, evolution of each fund, current positions and operations.
 [117] Investments: value, return, breakdown by fund and operations.
-[118] The <b>Evolution of each fund</b> card draws one line per fund with its value at the close of each month (or, if you pick one, its value against what you contributed). It is an <b>estimate</b>: Kreix reconstructs the units you held from your operations and multiplies them by a price interpolated between the net asset values it knows. The more portfolio statements you import, the more faithful the curve is. With a month chosen you see the estimated value at the close, what was contributed during the month, the change excluding contributions and the month's return.
+[118] The <i>Evolution of each fund</i> card draws one line per fund with its value at the close of each month (or, if you pick one, its value against what you contributed). It is an estimate: Kreix reconstructs the units you held from your operations and multiplies them by a price interpolated between the net asset values it knows. The more portfolio statements you import, the more faithful the curve is. With a month chosen you see the estimated value at the close, what was contributed during the month, the change excluding contributions and the month's return.
 [119] Data: Import and Export
-[120] <b>Import</b> is explained in chapter 3. <b>Export</b> saves all your data in a single <i>.kreix</i> file to make a copy or move it to another device, and from there it is passed to the phone (chapter 8).
+[120] Import is explained in chapter 3. Export saves all your data in a single <i>.kreix</i> file to make a copy or move it to another device, and from there it is passed to the phone (chapter 8).
 [121] Export: the .kreix file and «Send to phone».
 [122] Settings
 [123] Organized in cards by topic. Each switch applies instantly:
-[124] <b>Your name, Language and What you're interested in.</b> The language changes the whole application (menus, help, notices, dates and numbers) without losing your place. In English numbers are written 1,234.56; in Spanish and Catalan, 1.234,56. If you turn off accounts or investments, their tabs are still there and you can turn them back on from the tab itself.
-[125] <b>Text size</b> (normal, large or extra large) for the whole application.
-[126] <b>Animated sky and light by time of day.</b>
-[127] <b>Count Bizum as income and expenses</b> and <b>Count incoming transfers as income</b>: they affect the savings rate calculation (chapter 6).
-[128] <b>Category rules.</b> Your rules take precedence over the ones Kreix comes with (chapter 5).
-[129] <b>Security</b> (change the password, automatic lock, lock now) and <b>Backups</b> (folder, how many to keep, restore): chapter 7.
-[130] <b>Your data:</b> where it is stored and <i>Delete all data</i> (leaves the database empty and keeps the settings). <b>About:</b> the version and what's new.
+[124] <i>Your name</i>, <i>Language</i> and <i>What you're interested in</i>. The language changes the whole application (menus, help, notices, dates and numbers) without losing your place. In English numbers are written 1,234.56; in Spanish and Catalan, 1.234,56. If you turn off accounts or investments, their tabs are still there and you can turn them back on from the tab itself.
+[125] <i>Text size</i> (normal, large or extra large) for the whole application.
+[126] <i>Animated sky and light by time of day</i>.
+[127] <i>Count Bizum as income and expenses</i> and <i>Count incoming transfers as income</i>: they affect the savings rate calculation (chapter 6).
+[128] <i>Category rules</i>: your rules take precedence over the ones Kreix comes with (chapter 5).
+[129] <i>Security</i> (change the password, automatic lock, lock now) and <i>Backups</i> (folder, how many to keep, restore): chapter 7.
+[130] <i>Your data</i>: where it is stored and <i>Delete all data</i> (leaves the database empty and keeps the settings). <i>About</i>: the version and what's new.
 [131] Settings: your name, language, what you're interested in, appearance, rules and your data.
 [132] Help
-[133] A glossary for people who don't know finance, in six topics: <i>Your money at a glance, Your bank accounts, Your investments, Return, Warnings</i> and <i>Using Kreix</i>. Each term unfolds when you click it, with how Kreix calculates it, an example, a warning (<i>Watch out</i>) and a tip (<i>What to do</i>). Next to the main figures there is a «?» that opens its explanation already unfolded. The <b>Ctrl+K</b> search also finds pages, actions, transactions and help terms.
+[133] A glossary for people who don't know finance, in six topics: <i>Your money at a glance, Your bank accounts, Your investments, Return, Warnings</i> and <i>Using Kreix</i>. Each term unfolds when you click it, with how Kreix calculates it, an example, a warning (<i>Watch out</i>) and a tip (<i>What to do</i>). Next to the main figures there is a «?» that opens its explanation already unfolded. The Ctrl+K search also finds pages, actions, transactions and help terms.
 [134] The transactions table
 [135] In Accounts, transactions go from the most recent to the oldest and, within the same day, in their real order (it is reconstructed from the chain of balances). You can search by description, filter by category and sort by clicking any header. With several accounts an <i>Account</i> column appears. Clicking a category in the expenses chart, or a budget, filters the table to those transactions.
 [136] Each transaction has a <b>•••</b> button (also double-click or right-click) to change its category, create a rule or copy the description. The table's <b>Export</b> button saves the rows you can see, with the current filter and order, as CSV (UTF-8, semicolon-separated, decimal comma) or Excel. It does not export to PDF.
 [137] Categories your way
-[138] Kreix categorizes your expenses with keyword rules (salary, groceries, subscriptions, leisure, restaurants, transport, housing, health, Bizum…), with a broad dictionary of common merchants and bills. <b>You're in charge:</b>
+[138] Kreix categorizes your expenses with keyword rules (salary, groceries, subscriptions, leisure, restaurants, transport, housing, health, Bizum…), with a broad dictionary of common merchants and bills. You can correct it whenever you like:
 [139] <b>Change category</b> of a transaction: no rule overrides your choice. <b>Back to the automatic category</b> hands it back to Kreix.
+[140] <b>Create rule for «…»</b> sends every description containing that word to a category, including the ones you import later. They are managed in <i>Settings &gt; Category rules</i>.
+[141] On Home, <i>To classify</i> counts the transactions without a category and, if a merchant repeats, suggests a rule to classify them in one click.
+[142] Budgets
+[143] In Accounts, the Budgets panel (<i>Set budgets</i> button) sets a monthly cap per category. The bar is green while you are under, yellow once you pass 85 % and red when you exceed it. With a month chosen it compares that month's spending; with all history, the average monthly spending. Home warns you about the ones you are about to exceed or already have.
+[144] Recurring payments
+[145] Kreix detects your subscriptions and monthly bills, tells you how much they add up to per month and per year and when the next one is due. A charge counts as recurring if it repeats at least three months in a row, about every 30 days and with a stable amount (up to a 20 % difference). If it stops appearing for a month and a half it is considered cancelled. Groceries do not qualify (the amount varies and it repeats more than once a month), and transfers, Bizum and income never count.
+[146] With ••• (or right-click) on an expense, <i>Mark «…» as a recurring payment</i> adds it even if Kreix does not detect it (a single charge is enough; an annual one counts a twelfth per month). <i>«…» is not a recurring payment</i> removes it if Kreix got it wrong. The ones you marked say «marked by you» and can be unmarked.
+[147] Savings goals
+[148] In Home, the Savings goals panel shows one bar per goal. <i>Manage goals</i> lets you create, edit and delete goals (for example, «€1,000 for a holiday») and add savings. Kreix does not move money: it only keeps count. If you give a goal a date, it tells you how much you would need to set aside each month to get there on time.
+[149] Transfers between your accounts
+[150] An outgoing and an incoming amount of the same size in two of your accounts are paired and count neither as an expense nor as income. Incoming transfers do count as income and outgoing ones are neutral, unless you change that in Settings.
+[151] Warnings about what doesn't add up
+[152] Instead of importing silently, Kreix warns you about balances with gaps, a portfolio that does not match the operations or inconsistent amounts.
+[153] Figure
+[154] What it is and how it is calculated
+[155] Net worth
+[156] The balance of your accounts plus the market value of the latest portfolio snapshot of each fund. Home shows how much is cash and how much is invested, and what percentage each part is.
+[157] Overall return
+[158] (market value − invested capital) ÷ invested capital, according to the portfolio statement.
+[159] Savings rate
+[160] (income − expenses) ÷ income for the month. It can be negative.
+[161] IRR
+[162] Internal rate of return, annualized with irregular dates (XIRR, 365-day basis). It takes into account when you contributed each euro.
+[163] TWR
+[164] Time-weighted return: it chains the stretches between contributions, so the moment you contribute does not affect it.
+[165] What counts as income or expense
+[166] Transfers between your own accounts that come in count as income; outgoing ones are neutral. It is an option in Settings.
+[167] Bizum payments count as income or expense. This is also an option in Settings.
+[168] Contributions to MyInvestor are not an expense: they are calculated from MyInvestor purchases, so they are not counted twice.
+[169] How far to trust the IRR and the TWR
+[170] They are reconstructed from the operations history. If an operation is missing, the portfolio does not match them: Kreix warns you and hides the IRR and the TWR until it is fixed, instead of showing misleading figures. To avoid this, export the complete history from your bank, from the very beginning.
+[171] The end-of-month forecast and the value of the funds at each month's close are estimates, not exact figures. Help explains how each one is calculated.
+[172] Privacy mode
+[173] The eye in the sidebar (or Ctrl+H) blurs every amount in euros, in charts and tables too: you can tell there is a number, never which one. The real figure never even reaches the screen, so it is safe for sharing your screen or working in public.
+[174] How to read each chart
+[175] Under each chart there is a sentence that sums up what it shows, for example «Your balance has risen by €3,099.12 in this period».
+[176] Your data is never stored in the clear. With the master password, data is encrypted on your device and only decrypted in memory while Kreix is open. What is on disk is a single encrypted file, <code>kreix.krx</code>, in <code>%APPDATA%\Kreix</code>.
+[177] How Kreix protects your data
+[178] The key is derived from your password with PBKDF2-HMAC-SHA256 (600,000 iterations and a random salt) and the data is encrypted with Fernet (authenticated AES). A wrong password or a tampered file is rejected.
+[179] When you unlock, the database is decrypted straight into RAM, with no temporary files in the clear. Kreix saves the encrypted file a few seconds after each change and on closing, with atomic writes and a <i>.bak</i> copy that is also encrypted.
+[180] Kreix does not use the network: there are no accounts, servers or telemetry.
+[181] Changing the password
+[182] <b>Settings &gt; Security</b> changes it after checking the current one. The data is re-encrypted with a new key and salt, and the backups are re-encrypted with the new one too, so none of them can still be opened with the old one.
+[183] Automatic lock
+[184] Kreix hides everything and asks for the password again:
+[185] after a few minutes without touching the device (1, 2, 5, 10, 15 or 30; or never),
+[186] when you minimize the window,
+[187] when Windows is locked (Win+L) or the device goes to sleep (each one can be turned off).
+[188] Ctrl+L or <i>Settings &gt; Security &gt; Lock now</i> locks it instantly. From the third failed attempt in a row you have to wait 5, 10, 20 and, at most, 30 seconds before trying again.
+[189] Automatic backups
+[190] Kreix makes an encrypted copy (<code>Kreix-copia-YYYY-MM-DD_HH-MM.kreix</code>) when it opens if there is none yet, after saving changes (at most one per hour and never if there is nothing new) and when it closes.
+[191] They are stored in the folder you choose in <i>Settings &gt; Backups</i> (by default, next to your data) and the latest 3, 5, 10 or 20 are kept.
+[192] At the bottom left you see when the last one was made. <b>Check the latest backup</b> really opens it and tells you how many transactions and accounts it has.
+[193] They are restored from the same screen by typing the master password.
+[194] Backups are stored by default next to your data. To be safe from a disk failure, choose a folder on another drive or in a cloud you already use: the file is encrypted.
+[195] If you forget the password
+[196] There is no way to recover the data. On the lock screen, <b>I forgot the password</b> deletes the encrypted file (after asking for confirmation) so you can start from scratch with a new password and import your statements again. That is why backups and a password written down in a safe place are so important.
+[197] What is not encrypted
+[198] A <i>.kreix</i> file exported without ticking the encryption box, and the file you import while Kreix validates it. Treat them as sensitive data: they contain your financial information.
+[199] The .kreix file
+[200] <b>Data &gt; Export</b> creates a <i>.kreix</i> file (a ZIP with a consistent copy of the database and a card with the version and the totals). It is used to make a backup or to move your data to another computer.
+[201] The <b>Encrypt the file with my master password</b> box is on by default. When you import it, on this or another computer, Kreix asks for the password it was exported with.
+[202] If you untick the box, the file is left unencrypted: keep it somewhere safe and do not share it.
+[203] Everything is exported: accounts, transactions, categories, operations, portfolio and settings (also your name and your language), including the duplicate protection.
+[204] Moving your data to another computer
+[205] On the source computer, <b>Data &gt; Export</b> and save the <i>.kreix</i> file.
+[206] On the other computer, install Kreix, go to <b>Import</b> and drag the file in.
+[207] The data ends up identical to the source.
+[208] <b>Importing a .kreix replaces</b> any data on that device (it asks for confirmation if there was some). A received file is treated as untrusted: only its two entries are accepted, the integrity of the database is checked, and it is rejected if it contains triggers or views, if it comes from a newer version or if it is too large.
+[209] Sending your data to the phone with a QR code
+[210] This is how you take your data from the computer to the phone app without cables or a connection. First install the app on the phone (chapter 9). Then:
+[211] On the computer, open <b>Data &gt; Export &gt; Send to phone</b>. A QR code appears that keeps changing (about six codes per second).
+[212] On the phone, open the app, go to <b>Data</b> and tap <b>Scan the QR code</b>.
+[213] Point the camera at the computer screen, without moving it, until the progress bar reaches 100 %. It does not need to start anywhere in particular: the app pieces the parts together.
+[214] All the data is transferred, in the same format as the <i>.kreix</i> file, and <b>it replaces whatever is on the phone</b>. The first time, the phone will ask for permission to use the camera.
+[215] The phone app is a web application (PWA) that runs the same logic as the Windows program, with the interface adapted to the phone. It installs from the browser, works without a connection and stores everything encrypted on the phone in the same format as the computer. It shows the same figures, charts and explanations as the program.
+[216] Installing it on Android
+[217] Open Kreix in Chrome from the phone itself (<i>dasuarezang.github.io/kreix-web/app/</i>). The first time it downloads about 20 MB; after that it works without a connection.
+[218] Open the menu: the three dots (⋮), at the top right.
+[219] Tap «Install app». If you don't see it, tap «Add to Home screen» and then «Install»: they do the same thing.
+[220] Confirm with «Install». No app store and no account.
+[221] Open it from the home screen. It opens full screen, like any other app.
+[222] In Samsung Internet the steps are: three-line menu (≡), at the bottom right → «Add page to» → «Home screen» → «Add». In Edge they are almost the same as in Chrome.
+[223] Installing it on iPhone and iPad
+[224] Open Kreix in Safari. If the link opens inside another app (WhatsApp, Instagram…), copy it and paste it into Safari.
+[225] Tap Share: the square with an arrow pointing up (at the bottom on iPhone, at the top right on iPad).
+[226] Scroll down and tap «Add to Home Screen». The list is long: swipe it up until you see the option with a square and a «+».
+[227] Leave «Kreix» as the name and tap «Add», at the top right.
+[228] Open it from the icon, not from Safari: that way it displays full screen.
+[229] First launch on the phone
+[230] It works just like on the computer: you create a master password (with the same meter), choose language, name and what you want to manage, and you can try it with sample data.
+[231] Master password
+[232] Welcome
+[233] First screen
+[234] The screens
+[235] At the bottom there is a bar with five tabs: Home, Accounts, Investments, Data and Settings. At the top, three buttons: Help («?»), privacy mode (the eye) and the light or dark theme switch.
+[236] Home, Accounts and Investments show the same as the Windows program, with the cards stacked. Transactions have their menu to change the category or create rules, and you can set budgets and goals.
+[237] Help has the same glossary as the computer.
+[238] Data: import, receive and export
+[239] In the <b>Data</b> tab you can <b>Choose files</b> (CSV or Excel statements, or a <i>.kreix</i> file) from the phone's Downloads or Files folders, with the same «Review before importing» preview as on the computer. Below it, <b>Scan the QR code</b> receives the data from the computer and <b>Export data…</b> saves a <i>.kreix</i> file (encrypted if you leave the box ticked).
+[240] Importing statements
+[241] Receiving from the computer and exporting
+[242] Settings and security on the phone
+[243] Here you find the language, name, what you're interested in, text size, animated sky and the Bizum and transfers options, just like on the computer, and the category rules.
+[244] In <i>Security</i>, <i>Change master password…</i> and <i>Lock now</i>.
+[245] <i>Automatic lock</i>: if you don't use Kreix for a few minutes, it hides your data and asks for the password again. You choose how long.
+[246] <i>Lock when leaving the app</i>: when you switch apps or turn off the screen, Kreix asks for the password again before showing your data.
+[247] On the phone, backups are made by hand from <i>Data &gt; Export</i>: save the <i>.kreix</i> file in your cloud or send it to yourself. Kreix also keeps the previous version of your data, encrypted, in case something goes wrong while saving.
+[248] Appearance and calculations
+[249] Differences from the Windows program
+[250] Designed for importing and organizing at leisure, with keyboard shortcuts.
+[251] Designed for checking your finances and for importing statements downloaded on the phone itself.
+[252] Stores the data in <code>%APPDATA%\Kreix</code> and makes automatic backups.
+[253] Stores the data encrypted inside the phone's browser. Backups are made by hand, by exporting a <i>.kreix</i> from time to time.
+[254] Generates the QR code to send the data.
+[255] Reads the QR code with the camera.
+[256] Installs with a Windows installer.
+[257] Installs from the browser, with no app store.
+[258] The app's data lives in the browser's storage: <b>if you clear the site data or uninstall the browser, it is lost</b>. Save an exported <i>.kreix</i> file from time to time, or send the data again from the computer.
+[259] On a Mac or on Linux you can use this same app from the browser, since the program with an installer is only for Windows.
+[260] Keyboard shortcuts (Windows program)
+[261] <kbd>Ctrl</kbd> + <kbd>H</kbd>
+[262] Hides or shows the amounts (privacy mode).
+[263] <kbd>Ctrl</kbd> + <kbd>1</kbd> … <kbd>7</kbd>
+[264] Switch pages, in this order: Home, Accounts, Investments, Import, Export, Settings, Help.
+[265] <kbd>Ctrl</kbd> + <kbd>K</kbd>
+[266] Search everything: pages, actions, transactions and help explanations.
+[267] <kbd>Ctrl</kbd> + <kbd>T</kbd>
+[268] Switches between light and dark mode.
+[269] <kbd>Ctrl</kbd> + <kbd>F</kbd>
+[270] Goes to the transactions search box.
+[271] <kbd>Ctrl</kbd> + <kbd>L</kbd>
+[272] Locks Kreix instantly.
+[273] Recalculates the page.
+[274] Move through the month's budgets in Home.
+[275] Little tricks
+[276] Click the «?» next to a figure to see its definition and how Kreix calculates it.
+[277] <i>Undo</i> only reverts the last change: use it right afterwards, while the notice is still on screen.
+[278] To add a new month there is no need to trim the statement: download it complete, drop it in and only what is new is added.
+[279] If you find reading hard, <i>Settings &gt; Text size</i> makes the text bigger throughout the application.
+[280] The sun and moon switch, below the side menu (on the phone, at the top right), changes between light and dark mode.
+[281] «Try with sample data» lets you explore without importing anything, and it disappears by itself when you import your data.
+[282] Kreix handles tens of thousands of transactions: they are sorted, filtered and loaded in a fraction of a second, and the window remembers its size and the last page.
+[283] Windows warns me when I open the installer.
+[284] That is because the installer is not signed yet. Click <b>More info</b> and then <b>Run anyway</b>.
+[285] Kreix doesn't recognize my statement.
+[286] Click <b>Assign the columns</b> and tell it which column is the date, the description and the amount. If the file is a PDF, download it as CSV or Excel: Kreix does not import PDFs.
+[287] The file can't be read.
+[288] Download it again, as CSV or Excel and without opening or editing it first in another application. Kreix explains the reason on the card itself.
+[289] The amounts come out with the sign reversed.
+[290] In the column wizard, say that expenses come as positive numbers (or correct the amount's sign) and check the preview before saving.
+[291] I made a mistake when importing.
+[292] Click <b>Undo</b> in the notice that appears right afterwards. If the notice is already gone, <i>Settings &gt; Delete all data</i> leaves the database empty (the settings are kept) so you can start again.
+[293] The IRR and the TWR don't appear.
+[294] Kreix hides them when the portfolio does not match the operations (one is missing). Import the complete operations history from the beginning.
+[295] A transaction is in the wrong category.
+[296] With ••• (or right-click) choose <b>Change category</b>, or create a rule so it always happens.
+[297] I forgot the password.
+[298] It cannot be recovered. On the lock screen, <b>I forgot the password</b> deletes the encrypted file so you can start from scratch with a new one.
+[299] The QR code doesn't complete on the phone.
+[300] Bring the phone closer without moving it, turn up the brightness of the computer screen, avoid reflections and check that the browser has camera permission in the phone's settings.
+[301] The phone app won't install or the option doesn't appear.
+[302] Use Chrome (Android) or Safari (iPhone). On iPhone, if the link opened from another app, copy it and open it directly in Safari.
+[303] The data on my phone disappeared.
+[304] It is stored in the browser: if the site data is cleared, it is lost. Send it again from the computer with the QR code or import your latest <i>.kreix</i>.
+[305] Everything you own: the balance of your accounts plus the value of your investment portfolio.
+[306] Cash
+[307] The money available in your accounts, which you can use right away.
+[308] What share of what you earn in the month you don't spend: (income − expenses) ÷ income.
+[309] Net asset value
+[310] The price of one unit of a fund on a specific day.
+[311] Unit
+[312] Each «slice» of an investment fund. Your investment is worth units × net asset value.
+[313] Capital gain
+[314] The profit (or loss) on an investment: what it is worth now minus what you put in.
+[315] Return
+[316] The capital gain as a percentage of what you invested.
+[317] Return that doesn't depend on when you contribute: it chains the stretches between contributions.
+[318] Annualized return that does take into account when you contributed each amount.
+[319] ISIN
+[320] The 12-character international code that identifies a fund.
+[321] Recurring payment
+[322] A charge that repeats every month with a similar amount: subscriptions, bills.
+[323] Transfer
+[324] Moving money between two of your accounts. It is neither an expense nor income.
+[325] Category rule
+[326] «If the description contains this word, it goes to this category». Yours take precedence over Kreix's.
+[327] The password your data is encrypted with. It cannot be recovered.
+[328] .kreix file
+[329] A single file with all your data, for backups and for moving it to another device.
+[330] PWA
+[331] The phone app: a web application that installs from the browser and works without a connection.
+[332] Is something unclear?
+[333] Kreix's Help explains every figure with examples, and the website has the guide online and the frequently asked questions:<br/><b>dasuarezang.github.io/kreix-web</b>

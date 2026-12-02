@@ -114,7 +114,7 @@ kbd { font: 700 8.3pt var(--body); border: 1px solid var(--edge); border-bottom-
 .shot figcaption { padding-top: 1.6mm; font-size: 8.4pt; font-style: italic; color: var(--muted); }
 .w40 { width: 40%; } .w50 { width: 50%; } .w52 { width: 52%; } .w62 { width: 62%; } .w64 { width: 64%; } .w66 { width: 66%; } .w72 { width: 72%; } .w86 { width: 86%; }
 .phones { display: flex; justify-content: center; gap: 5mm; margin: 4mm 0 5mm; break-inside: avoid; }
-.phones .shot { flex: 1 1 0; max-width: 40mm; margin: 0; }
+.phones .shot { flex: 1 1 0; max-width: 35mm; margin: 0; }
 .phones.two-up .shot { max-width: 44mm; }
 
 /* ---------- preguntas y glosario ---------- */
@@ -156,3 +156,12 @@ kbd { font: 700 8.3pt var(--body); border: 1px solid var(--edge); border-bottom-
 .side { display: grid; grid-template-columns: 1fr 58mm; gap: 7mm; align-items: start; }
 .side .figs { margin-top: 0; }
 .side .shot { width: 100%; }
+.side-phones { grid-template-columns: 1fr 76mm; margin-bottom: 4mm; }
+.side-phones .phones .shot { max-width: 36mm; }
+.side-phones .phones { margin: 0; gap: 4mm; }
+/* los parrafos pueden partirse entre paginas, pero sin dejar lineas sueltas; los avisos (cortos) van enteros */
+p, .tip, .warn { orphans: 3; widows: 3; }
+/* Programa de Windows / App del movil: entre dos rayas finas con el degradado de la marca y otra en medio, en vertical */
+.two { position: relative; padding: 4mm 0; border-style: solid; border-width: .6mm 0; border-image: var(--brand-line) 1; }
+.two::before { content: ""; position: absolute; left: calc(50% - .3mm); top: 4mm; bottom: 4mm; width: .6mm; background: linear-gradient(180deg, var(--accent), color-mix(in srgb, var(--accent) 62%, var(--red)), color-mix(in srgb, var(--accent) 30%, var(--red)), var(--red)); }
+.two .card { padding: 0 2mm; }

@@ -81,6 +81,27 @@ def preparar_copia(html_path: Path, tmp: Path) -> Path:
     return copia
 
 
+def navegacion(pdf: Path, idioma: str, indice: str, titulos: list[str], paginas: list[int]) -> None:
+    """Marcadores en el panel lateral del visor, indice con enlaces a cada capitulo y autor en las propiedades del PDF.
+    Se guarda en modo incremental: el contenido que imprimio el navegador no se toca (reescribirlo rompia los degradados del logo)."""
+    with pymupdf.open(pdf) as doc:
+        portada = "Cover" if idioma == "en" else "Portada"
+        doc.set_toc([[1, portada, 1], [1, indice, 2]] + [[1, f"{n}. {t}", p] for n, (t, p) in enumerate(zip(titulos, paginas), start=1)])
+        pagina_indice = doc[1]
+        ancho = pagina_indice.rect.width
+        for t, p in zip(titulos, paginas):
+            zonas = pagina_indice.search_for(t)
+            if not zonas:
+                sys.exit(f"No encuentro «{t}» en el indice para enlazarlo.")
+            r = zonas[0]
+            zona = pymupdf.Rect(40, r.y0 - 6, ancho - 40, r.y1 + 6)
+            pagina_indice.insert_link({"kind": pymupdf.LINK_GOTO, "page": p - 1, "from": zona, "to": pymupdf.Point(0, 0)})
+        meta = doc.metadata
+        meta.update({"author": "Daniel Suárez Angosto", "creator": "Kreix"})
+        doc.set_metadata(meta)
+        doc.saveIncr()
+
+
 def generar(idioma: str) -> None:
     if idioma != "es":
         from traducir import construir
@@ -108,6 +129,8 @@ def generar(idioma: str) -> None:
         else:
             sys.exit("Los numeros de pagina no se estabilizan.")
         salida.write_bytes(prueba.read_bytes())
+    indice = re.search(r'<h2 class="big">([^<]+)</h2>', html).group(1)
+    navegacion(salida, idioma, indice, titulos, paginas)
     with pymupdf.open(salida) as doc:
         total = len(doc)
     print(f"{salida.name}: {total} paginas. Capitulos en las paginas {paginas}.")
