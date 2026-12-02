@@ -16,8 +16,8 @@ from extraer import FUENTE, fragmentos, hojas
 
 AQUI = Path(__file__).resolve().parent
 IDIOMAS = {
-    "ca": {"title": "Kreix · Guia d'ús", "pie": "Kreix · Guia d'ús"},
-    "en": {"title": "Kreix · User guide", "pie": "Kreix · User guide"},
+    "ca": {"title": "Kreix: Guia d'ús", "pie": "Kreix: Guia d'ús"},
+    "en": {"title": "Kreix: User guide", "pie": "Kreix: User guide"},
 }
 
 
